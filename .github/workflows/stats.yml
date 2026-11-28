@@ -17,7 +17,7 @@ jobs:
 
       - name: Generate stats.svg
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN }}
           GITHUB_USER: xxadreww
         run: python3 scripts/stats.py
 
