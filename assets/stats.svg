@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" width="840" height="190">
+  <!-- Card 1: Total -->
+  <rect x="2" y="2" width="264" height="186" rx="18" fill="#130f1c" stroke="#4c3a69" stroke-width="1.5"/>
+  
+    <circle cx="134" cy="95" r="56" fill="none" stroke="#261b3a" stroke-width="11"/>
+    <circle cx="134" cy="95" r="56" fill="none" stroke="#a855f7" stroke-width="11"
+            stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="351.86"
+            transform="rotate(-90 134 95)"/>
+    <text x="134" y="99" text-anchor="middle" fill="#ffffff"
+          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">0</text>
+    <text x="134" y="121" text-anchor="middle" fill="#a78bfa"
+          font-family="ui-monospace, 'Cascadia Code', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">TOTAL</text>
+    
+
+  <!-- Card 2: Year -->
+  <rect x="288" y="2" width="264" height="186" rx="18" fill="#130f1c" stroke="#4c3a69" stroke-width="1.5"/>
+  
+    <circle cx="420" cy="95" r="56" fill="none" stroke="#331a2d" stroke-width="11"/>
+    <circle cx="420" cy="95" r="56" fill="none" stroke="#ec4899" stroke-width="11"
+            stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="351.86"
+            transform="rotate(-90 420 95)"/>
+    <text x="420" y="99" text-anchor="middle" fill="#ffffff"
+          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">0</text>
+    <text x="420" y="121" text-anchor="middle" fill="#a78bfa"
+          font-family="ui-monospace, 'Cascadia Code', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">2026</text>
+    
+
+  <!-- Card 3: Month -->
+  <rect x="574" y="2" width="264" height="186" rx="18" fill="#130f1c" stroke="#4c3a69" stroke-width="1.5"/>
+  
+    <circle cx="706" cy="95" r="56" fill="none" stroke="#291d3d" stroke-width="11"/>
+    <circle cx="706" cy="95" r="56" fill="none" stroke="#c084fc" stroke-width="11"
+            stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="351.86"
+            transform="rotate(-90 706 95)"/>
+    <text x="706" y="99" text-anchor="middle" fill="#ffffff"
+          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">0</text>
+    <text x="706" y="121" text-anchor="middle" fill="#a78bfa"
+          font-family="ui-monospace, 'Cascadia Code', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">MES</text>
+    
+</svg>
