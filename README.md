@@ -64,3 +64,11 @@ Beyond web applications, I also work on automation projects and **Discord** bot 
 </p>
 
 ---
+
+### <img src="https://api.iconify.design/lucide/activity.svg?color=%23a855f7" width="18" align="absmiddle" /> Contributions
+
+<p align="center">
+  <img src="./assets/stats.svg" width="100%" alt="Contribuciones de GitHub" />
+</p>
+
+---
