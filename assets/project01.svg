@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 430" width="440" height="430">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1233" />
+      <stop offset="65%" stop-color="#2e1a4d" />
+      <stop offset="100%" stop-color="#160f24" />
+    </linearGradient>
+    <linearGradient id="btn1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9333ea" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <clipPath id="bannerClip1">
+      <rect x="1" y="1" width="438" height="205" rx="15" />
+    </clipPath>
+  </defs>
+
+  
+  <rect x="1" y="1" width="438" height="428" rx="16" fill="#130f1c" stroke="#4c3a69" stroke-width="1.5" />
+
+  
+  <g clip-path="url(#bannerClip1)">
+    <rect x="1" y="1" width="438" height="205" fill="url(#sky1)" />
+
+    
+    <circle cx="48" cy="72" r="1.3" fill="#e9d5ff" opacity="0.8" />
+    <circle cx="95" cy="48" r="1" fill="#c4b5fd" opacity="0.7" />
+    <circle cx="150" cy="30" r="1.5" fill="#f3e8ff" opacity="0.9" />
+    <circle cx="285" cy="36" r="1.2" fill="#e9d5ff" opacity="0.7" />
+    <circle cx="318" cy="78" r="1" fill="#c4b5fd" opacity="0.8" />
+    <circle cx="408" cy="112" r="1.4" fill="#e9d5ff" opacity="0.6" />
+    <circle cx="32" cy="128" r="1.2" fill="#c4b5fd" opacity="0.7" />
+
+    
+    <circle cx="382" cy="54" r="24" fill="#d8b4fe" />
+    <circle cx="375" cy="48" r="4" fill="#c084fc" opacity="0.5" />
+    <circle cx="390" cy="60" r="5" fill="#c084fc" opacity="0.45" />
+    <circle cx="386" cy="42" r="2.5" fill="#c084fc" opacity="0.4" />
+
+    
+    <path d="M335 76 h46 a8 8 0 0 1 0 16 h-46 a8 8 0 0 1 0 -16 Z" fill="#4c2d73" opacity="0.85" />
+    <path d="M352 68 h28 a6 6 0 0 1 0 12 h-28 a6 6 0 0 1 0 -12 Z" fill="#6b3fa0" opacity="0.85" />
+    <path d="M18 112 h42 a7 7 0 0 1 0 14 h-42 a7 7 0 0 1 0 -14 Z" fill="#4c2d73" opacity="0.75" />
+
+    
+    <g fill="#1c122e">
+      <rect x="0" y="158" width="28" height="48" />
+      <rect x="28" y="142" width="24" height="64" />
+      <rect x="52" y="168" width="32" height="38" />
+      <rect x="84" y="150" width="26" height="56" />
+      <rect x="330" y="146" width="28" height="60" />
+      <rect x="358" y="164" width="30" height="42" />
+      <rect x="388" y="138" width="26" height="68" />
+      <rect x="414" y="156" width="26" height="50" />
+    </g>
+    
+    <g fill="#a855f7" opacity="0.55">
+      <rect x="34" y="150" width="4" height="5" /><rect x="42" y="150" width="4" height="5" />
+      <rect x="34" y="162" width="4" height="5" /><rect x="92" y="158" width="4" height="5" />
+      <rect x="338" y="156" width="4" height="5" /><rect x="346" y="156" width="4" height="5" />
+      <rect x="394" y="148" width="4" height="5" /><rect x="402" y="148" width="4" height="5" />
+      <rect x="394" y="160" width="4" height="5" /><rect x="422" y="166" width="4" height="5" />
+    </g>
+
+    
+    <g transform="translate(112, 48)">
+      
+      <rect x="0" y="0" width="216" height="128" rx="10" fill="#231738" stroke="#c084fc" stroke-width="2" />
+      
+      <rect x="1" y="1" width="214" height="20" rx="9" fill="#322052" />
+      <circle cx="14" cy="11" r="3" fill="#f472b6" />
+      <circle cx="24" cy="11" r="3" fill="#facc15" />
+      <circle cx="34" cy="11" r="3" fill="#4ade80" />
+      <rect x="64" y="8" width="88" height="6" rx="3" fill="#583c87" />
+
+      
+      <rect x="8" y="28" width="46" height="90" rx="5" fill="#1a112b" />
+      <rect x="14" y="36" width="34" height="6" rx="2" fill="#a855f7" />
+      <rect x="14" y="48" width="28" height="5" rx="2" fill="#583c87" />
+      <rect x="14" y="59" width="32" height="5" rx="2" fill="#583c87" />
+      <rect x="14" y="70" width="24" height="5" rx="2" fill="#583c87" />
+
+      
+      <rect x="62" y="28" width="144" height="36" rx="5" fill="#2b1c47" stroke="#6b3fa0" stroke-width="1" />
+      <circle cx="78" cy="46" r="9" fill="#9333ea" />
+      <path d="M75 42 h6 v8 h-6 Z" fill="#ffffff" opacity="0.9" />
+      <rect x="94" y="38" width="60" height="6" rx="2" fill="#e9d5ff" />
+      <rect x="94" y="49" width="42" height="5" rx="2" fill="#a78bfa" />
+      <rect x="172" y="40" width="24" height="12" rx="6" fill="#22c55e" opacity="0.85" />
+
+      
+      <rect x="62" y="72" width="68" height="46" rx="5" fill="#1a112b" stroke="#4c3a69" stroke-width="1" />
+      <rect x="70" y="81" width="36" height="5" rx="2" fill="#c084fc" />
+      <rect x="70" y="92" width="50" height="4" rx="2" fill="#583c87" />
+      <rect x="70" y="102" width="40" height="4" rx="2" fill="#583c87" />
+
+      <rect x="138" y="72" width="68" height="46" rx="5" fill="#1a112b" stroke="#4c3a69" stroke-width="1" />
+      <rect x="146" y="81" width="32" height="5" rx="2" fill="#c084fc" />
+      <rect x="146" y="92" width="48" height="4" rx="2" fill="#583c87" />
+      <rect x="146" y="102" width="36" height="4" rx="2" fill="#583c87" />
+
+      
+      <rect x="88" y="128" width="40" height="10" fill="#a78bfa" />
+      <rect x="68" y="138" width="80" height="6" rx="3" fill="#c084fc" />
+    </g>
+
+    
+    <rect x="16" y="16" width="96" height="24" rx="12" fill="#130f1c" fill-opacity="0.8" stroke="#6b4e96" stroke-width="1" />
+    <text x="64" y="32" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, &#39;Cascadia Code&#39;, monospace" font-size="11" font-weight="600" letter-spacing="0.8">PROJECT PINNED 01</text>
+
+    
+    <line x1="0" y1="205" x2="440" y2="205" stroke="#3b2c54" stroke-width="1" />
+  </g>
+
+  
+  <text x="24" y="242" fill="#ffffff" font-family="&#39;Segoe UI&#39;, system-ui, -apple-system, sans-serif" font-size="21" font-weight="700">Issabel 4 PBX Admin UI</text>
+  <text x="24" y="263" fill="#a78bfa" font-family="ui-monospace, &#39;Cascadia Code&#39;, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">PHP · WEB INTERFACE REDESIGN</text>
+
+  <text x="24" y="290" fill="#cbd5e1" font-family="&#39;Segoe UI&#39;, system-ui, -apple-system, sans-serif" font-size="13.5">Rediseño moderno y limpio para la vista principal</text>
+  <text x="24" y="309" fill="#cbd5e1" font-family="&#39;Segoe UI&#39;, system-ui, -apple-system, sans-serif" font-size="13.5">del módulo pbxadmin en centrales Issabel 4.</text>
+
+  
+  <g font-family="ui-monospace, &#39;Cascadia Code&#39;, monospace" font-size="11" font-weight="600" fill="#d8b4fe">
+    <rect x="24" y="328" width="48" height="24" rx="12" fill="#1e1630" stroke="#5b4380" stroke-width="1" />
+    <text x="48" y="344" text-anchor="middle">PHP</text>
+
+    <rect x="80" y="328" width="48" height="24" rx="12" fill="#1e1630" stroke="#5b4380" stroke-width="1" />
+    <text x="104" y="344" text-anchor="middle">CSS</text>
+
+    <rect x="136" y="328" width="76" height="24" rx="12" fill="#1e1630" stroke="#5b4380" stroke-width="1" />
+    <text x="174" y="344" text-anchor="middle">ISSABEL</text>
+  </g>
+
+  
+  <rect x="24" y="372" width="176" height="36" rx="18" fill="url(#btn1)" />
+  <text x="112" y="395" text-anchor="middle" fill="#ffffff" font-family="&#39;Segoe UI&#39;, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600">Ver repositorio ↗</text>
+
+  <rect x="342" y="372" width="34" height="36" rx="10" fill="#1e1630" stroke="#5b4380" stroke-width="1" />
+  <text x="359" y="394" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">&lt;/&gt;</text>
+
+  <rect x="382" y="372" width="34" height="36" rx="10" fill="#1e1630" stroke="#5b4380" stroke-width="1" />
+  <text x="399" y="395" text-anchor="middle" fill="#d8b4fe" font-family="&#39;Segoe UI&#39;, sans-serif" font-size="14" font-weight="600">↗</text>
+</svg>
