@@ -3,16 +3,16 @@
 <img src="./assets/banner.jpg" width="100%" alt="Francisco Javier Banner" />
 
 <p>
-  <img src="https://img.shields.io/badge/Main-Frontend-a855f7?style=flat-square&labelColor=1e1b2e" height="26" />
-  <img src="https://img.shields.io/badge/Focus-Web_%26_Backend-a855f7?style=flat-square&labelColor=1e1b2e" height="26" />
-  <img src="https://img.shields.io/badge/Mindset-Code_%C2%B7_Build_%C2%B7_Learn-a855f7?style=flat-square&labelColor=1e1b2e" height="26" />
+  <img src="https://img.shields.io/badge/Main-Frontend-a855f7?style=for-the-badge&labelColor=1e1b2e" height="40" />
+  <img src="https://img.shields.io/badge/Focus-Web_%26_Backend-a855f7?style=for-the-badge&labelColor=1e1b2e" height="40" />
+  <img src="https://img.shields.io/badge/Mindset-Code_%C2%B7_Build_%C2%B7_Learn-a855f7?style=for-the-badge&labelColor=1e1b2e" height="40" />
   <br/>
-  <a href="https://github.com/xxadreww?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-9333ea?style=flat-square&logo=github&logoColor=white&labelColor=1e1b2e" height="26" /></a>
-  <a href="mailto:francisco30293487@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-9333ea?style=flat-square&logo=gmail&logoColor=white&labelColor=1e1b2e" height="26" /></a>
+  <a href="https://github.com/xxadreww?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-9333ea?style=for-the-badge&logo=github&logoColor=white&labelColor=1e1b2e" height="40" /></a>
+  <a href="mailto:francisco30293487@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-9333ea?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1b2e" height="40" /></a>
 </p>
 
 <p>
-  <img src="https://flagcdn.com/w20/ve.png" width="20" align="absmiddle" alt="Venezuela" /> <b>Venezuela</b>
+  <img src="https://flagcdn.com/w40/ve.png" width="24" align="absmiddle" alt="Venezuela" /> <b>Venezuela</b>
 </p>
 
 </div>
