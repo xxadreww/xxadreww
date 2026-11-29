@@ -4,10 +4,10 @@
   
     <circle cx="134" cy="95" r="56" fill="none" stroke="#261b3a" stroke-width="11"/>
     <circle cx="134" cy="95" r="56" fill="none" stroke="#a855f7" stroke-width="11"
-            stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="230.12"
+            stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="215.34"
             transform="rotate(-90 134 95)"/>
     <text x="134" y="99" text-anchor="middle" fill="#ffffff"
-          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">173</text>
+          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">194</text>
     <text x="134" y="121" text-anchor="middle" fill="#a78bfa"
           font-family="ui-monospace, 'Cascadia Code', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">TOTAL</text>
     
@@ -17,10 +17,10 @@
   
     <circle cx="420" cy="95" r="56" fill="none" stroke="#331a2d" stroke-width="11"/>
     <circle cx="420" cy="95" r="56" fill="none" stroke="#ec4899" stroke-width="11"
-            stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="223.43"
+            stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="186.48"
             transform="rotate(-90 420 95)"/>
     <text x="420" y="99" text-anchor="middle" fill="#ffffff"
-          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">73</text>
+          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">94</text>
     <text x="420" y="121" text-anchor="middle" fill="#a78bfa"
           font-family="ui-monospace, 'Cascadia Code', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">2026</text>
     
@@ -33,7 +33,7 @@
             stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="0.00"
             transform="rotate(-90 706 95)"/>
     <text x="706" y="99" text-anchor="middle" fill="#ffffff"
-          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">36</text>
+          font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="28" font-weight="700">57</text>
     <text x="706" y="121" text-anchor="middle" fill="#a78bfa"
           font-family="ui-monospace, 'Cascadia Code', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">MES</text>
     
